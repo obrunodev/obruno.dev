@@ -1,0 +1,56 @@
+name: "Bruno R. Pianca"
+handle: "obruno.dev"
+location:
+  pt: "Jundiaí, São Paulo, Brasil"
+  en: "Jundiaí, São Paulo, Brazil"
+headline:
+  pt: "Desenvolvedor Backend • Python / FastAPI / Django • GCP / Azure • Agentes de IA"
+  en: "Backend Engineer • Python / FastAPI / Django • GCP / Azure • AI Agents"
+summary:
+  pt: "Desenvolvedor Backend com mais de 6 anos de experiência no ecossistema Python, atuando na construção de microsserviços, APIs assíncronas de alta escala, integrações complexas e agentes de IA em produção. Experiência como Tech Lead em plataforma HealthTech no GCP e atualmente Desenvolvedor Backend na G30 Inteligência Automotiva."
+  en: "Backend Engineer with 6+ years in the Python ecosystem, building microservices, high-scale async APIs, complex integrations, and production AI agents. Former Tech Lead for a GCP HealthTech platform and currently Backend Engineer at G30 Inteligência Automotiva."
+years_experience: 6
+current_role:
+  company: "G30 Inteligência Automotiva"
+  title:
+    pt: "Desenvolvedor Backend"
+    en: "Backend Engineer"
+  since: "2026-07"
+availability:
+  open_to_roles:
+    pt: "Aberto a conversas para posições Sênior Backend (Python / IA) e Tech Lead hands-on (remoto ou híbrido SP/Jundiaí)."
+    en: "Open to conversations for Senior Backend (Python / AI) and hands-on Tech Lead roles (remote or hybrid São Paulo / Jundiaí)."
+  open_to_projects:
+    pt: "Disponível para projetos selecionados de consultoria, arquitetura de agentes de IA, APIs críticas e MVPs sob medida."
+    en: "Available for selected consulting engagements, AI agent architectures, critical APIs, and tailored MVPs."
+contact:
+  email: "brunorpdev@gmail.com"
+  whatsapp_number: "+55 11 93718-3232"
+  whatsapp_url: "https://wa.me/5511937183232"
+  linkedin: "https://linkedin.com/in/brunorpdev"
+  github: "https://github.com/obrunodev"
+languages:
+  - code: "pt"
+    name:
+      pt: "Português"
+      en: "Portuguese"
+    level: "native"
+    honest_note:
+      pt: "Nativo / bilíngue no dia a dia profissional."
+      en: "Native speaker."
+  - code: "en"
+    name:
+      pt: "Inglês"
+      en: "English"
+    level: "elementary"
+    honest_note:
+      pt: "Leitura técnica sólida para documentação, código e arquitetura; conversação falada ainda em nível básico (elementary). Não adequado a vagas com exigência eliminatória de inglês falado fluente/C2."
+      en: "Strong technical reading for documentation, code, and architecture; spoken conversation is currently elementary. Not a fit for roles requiring eliminatory fluent/C2 spoken English."
+  - code: "ja"
+    name:
+      pt: "Japonês"
+      en: "Japanese"
+    level: "elementary"
+    honest_note:
+      pt: "Nível básico (elementary)."
+      en: "Elementary level."

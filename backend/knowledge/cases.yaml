@@ -1,0 +1,96 @@
+cases:
+  - slug: "g30"
+    title: "G30 Inteligência Automotiva"
+    badge: "FastAPI · Cosmos DB · IA"
+    short_desc:
+      pt: "FastAPI assíncrono, Cosmos DB e agente único com tool calling."
+      en: "Async FastAPI, Cosmos DB, and single-agent tool calling."
+    period:
+      pt: "jul/2026 – atual"
+      en: "Jul/2026 – present"
+    summary:
+      pt: "Reescrita da API core em FastAPI assíncrono sobre Azure Cosmos DB com Pydantic v2 e testes automatizados, além da consolidação do pipeline de IA conversacional em um Agente Único com Tool Calling para reduzir latência, custos operacionais e consumo de tokens."
+      en: "Rewrote the core API in async FastAPI backed by Azure Cosmos DB with Pydantic v2 and automated tests, and consolidated conversational AI into a Single Agent with Tool Calling to cut latency, operational cost, and token spend."
+    decisions:
+      pt:
+        - "Consolidação de pipeline multi-etapas em Agente Único com Tool Calling tipado, eliminando hops extras e reduzindo latência e tokens por turno."
+        - "I/O assíncrono em FastAPI + disciplina de partition keys no Azure Cosmos DB e contratos estritos em Pydantic v2."
+        - "Cobertura de testes automatizados garantindo paridade de contrato durante a reescrita da API core."
+      en:
+        - "Consolidated multi-step orchestration into a Single Agent with typed Tool Calling, cutting extra hops, per-turn latency, and token usage."
+        - "Async FastAPI I/O with strict Azure Cosmos DB partition-key discipline and Pydantic v2 contracts."
+        - "Automated regression test suite safeguarding API contract parity during core rewrite."
+    stack: ["Python", "FastAPI Async", "Pydantic v2", "Azure Cosmos DB", "Tool Calling", "pytest"]
+    nda_safe: true
+
+  - slug: "epigene"
+    title: "Epigene DNA Experts"
+    badge: "Tech Lead · GCP"
+    short_desc:
+      pt: "Tech Lead em HealthTech no GCP com DNA, wearables e LLMs."
+      en: "HealthTech Tech Lead on GCP with DNA, wearables, and LLMs."
+    period:
+      pt: "set/2023 – jan/2025 (11 meses como Tech Lead)"
+      en: "Sep/2023 – Jan/2025 (11 months as Tech Lead)"
+    summary:
+      pt: "Liderança técnica de plataforma HealthTech hospedada no Google Cloud Platform unificando processamento de exames de DNA, sincronização com wearables (Oura Ring e Apple Health), dashboards clínicos e recursos de IA com OpenAI e Gemini."
+      en: "Technical leadership for a GCP-hosted HealthTech platform unifying DNA exam processing, wearable integrations (Oura Ring and Apple Health), clinical dashboards, and AI features using OpenAI and Gemini."
+    decisions:
+      pt:
+        - "Pipelines assíncronos no GCP para normalizar dados heterogêneos de exames de DNA e wearables (Oura Ring, Apple Health)."
+        - "Separação de fronteiras de privacidade antes de acionar LLMs (OpenAI e Gemini) para síntese assistida."
+        - "Automação de deploys em ambientes de Homologação e Produção, garantindo previsibilidade de releases."
+      en:
+        - "Async GCP pipelines normalizing heterogeneous DNA lab results and wearable streams (Oura Ring, Apple Health)."
+        - "Privacy-conscious boundaries isolating sensitive data before invoking OpenAI and Gemini LLMs."
+        - "Automated staging and production deployment workflows for predictable HealthTech releases."
+    stack: ["GCP", "Python", "OpenAI", "Gemini", "Oura Ring", "Apple Health", "CI/CD"]
+    nda_safe: true
+
+  - slug: "primo"
+    title: "Grupo Primo · BRP"
+    badge: "EdTech · Scale"
+    short_desc:
+      pt: "EdTech em escala e integrações de e-commerce, ERPs e CRMs."
+      en: "High-scale EdTech and e-commerce, ERP, and CRM integrations."
+    period:
+      pt: "nov/2020 – jun/2022"
+      en: "Nov/2020 – Jun/2022"
+    summary:
+      pt: "Desenvolvimento ponta a ponta de plataforma de e-learning (EdTech) de alta escalabilidade para milhares de usuários ativos (Grupo Primo), além de e-commerces integrados a ERPs e CRMs sob medida com Python, Django e FastAPI."
+      en: "End-to-end engineering of a high-scale e-learning (EdTech) platform serving thousands of active learners (Grupo Primo), alongside e-commerce platforms integrated with external ERPs and custom CRMs using Python, Django, and FastAPI."
+    decisions:
+      pt:
+        - "Webhooks desacoplados e processamento idempotente para sustentar picos de acesso em lançamentos de cursos."
+        - "Camada de integração resiliente com retentativa controlada entre e-commerce, ERPs e CRMs externos."
+        - "Atuação completa do levantamento de requisitos até a entrega e sustentação em produção."
+      en:
+        - "Decoupled webhooks and idempotent processing to absorb course-launch traffic spikes."
+        - "Resilient integration layer with safe retries bridging e-commerce, ERPs, and CRMs."
+        - "Full lifecycle ownership from requirements discovery through production deployment."
+    stack: ["Python", "Django", "FastAPI", "E-commerce", "ERP Integrations", "CRM"]
+    nda_safe: true
+
+  - slug: "obruno"
+    title: "obruno.dev"
+    badge: "Google ADK · Cloud Run"
+    short_desc:
+      pt: "Este site: agente construído com Google ADK, Vertex AI e Cloud Run."
+      en: "This site: agent built with Google ADK, Vertex AI, and Cloud Run."
+    period:
+      pt: "2026"
+      en: "2026"
+    summary:
+      pt: "Portfólio interativo construído em torno de uma arquitetura híbrida com Google ADK + Vertex AI (gemini-3.5-flash), hospedado 100% no GCP com custo fixo próximo de zero: dois serviços Cloud Run em southamerica-east1 (Next.js BFF autenticado via IAM chamando FastAPI privado), FirestoreSessionService com TTL de 30 dias e fluxograma ADK ao vivo."
+      en: "Interactive portfolio built around a hybrid Google ADK + Vertex AI (gemini-3.5-flash) architecture, hosted 100% on GCP at near-zero fixed cost: two Cloud Run services in southamerica-east1 (IAM-authenticated Next.js BFF calling a private FastAPI agent), FirestoreSessionService with 30-day TTL, and live ADK flowchart telemetry."
+    decisions:
+      pt:
+        - "Backend de IA totalmente privado (--no-allow-unauthenticated) acessível somente pelo BFF Next.js via IAM Identity Token."
+        - "Topologia híbrida Google ADK: agentes especialistas com output_schema para análise de vaga/projeto e Concierge leve com FunctionTools determinísticas."
+        - "FirestoreSessionService herdando BaseSessionService do ADK (TTL 30d), Startup CPU Boost e OpenTelemetry exportando traces reais para o Google Cloud Trace."
+      en:
+        - "Fully private AI backend (--no-allow-unauthenticated) reachable only by the Next.js BFF via GCP IAM Identity Tokens."
+        - "Hybrid Google ADK topology: direct schema-enforced specialist agents for job fit/project blueprints plus a lean Concierge with deterministic FunctionTools."
+        - "Custom FirestoreSessionService extending ADK BaseSessionService (30d TTL), Startup CPU Boost, and OpenTelemetry exporting spans to Google Cloud Trace."
+    stack: ["Google ADK", "Vertex AI", "FastAPI", "Next.js App Router", "Cloud Run", "Cloud Firestore", "Cloud Trace"]
+    nda_safe: true

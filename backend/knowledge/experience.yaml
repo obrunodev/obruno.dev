@@ -1,0 +1,169 @@
+experiences:
+  - id: "g30"
+    company: "G30 Inteligência Automotiva"
+    role:
+      pt: "Desenvolvedor Backend"
+      en: "Backend Engineer"
+    period:
+      pt: "jul/2026 – atual"
+      en: "Jul/2026 – present"
+    location: "Vinhedo, SP"
+    highlights:
+      pt:
+        - "Reescrita da API core em FastAPI assíncrono com Azure Cosmos DB, Pydantic v2 e testes automatizados."
+        - "Otimização de pipeline de IA conversacional para Agente Único com Tool Calling, reduzindo latência, custos e consumo de tokens."
+      en:
+        - "Rewrote the core API in async FastAPI backed by Azure Cosmos DB, Pydantic v2, and automated test suites."
+        - "Consolidated conversational AI pipeline into a Single Agent with Tool Calling, cutting latency, infrastructure cost, and token usage."
+    stack: ["Python", "FastAPI", "Pydantic v2", "Azure Cosmos DB", "AI Agents", "Tool Calling", "pytest"]
+
+  - id: "arquitech"
+    company: "Arquitech Tecnologia Ltda"
+    role:
+      pt: "Desenvolvedor Backend"
+      en: "Backend Engineer"
+    period:
+      pt: "nov/2025 – mai/2026"
+      en: "Nov/2025 – May/2026"
+    location: "São Paulo, SP"
+    highlights:
+      pt:
+        - "Desenvolvimento de serviços estruturados em arquitetura monorepo utilizando Python, FastAPI, PostgreSQL e MongoDB."
+        - "Atuação na infraestrutura e processos de deploy com foco na estabilidade do sistema."
+        - "Garantia de qualidade de código por meio de code reviews colaborativos e pipelines de CI/CD."
+      en:
+        - "Built backend services inside a monorepo architecture using Python, FastAPI, PostgreSQL, and MongoDB."
+        - "Owned infrastructure and deployment workflows focused on production reliability."
+        - "Maintained code quality through collaborative code reviews and CI/CD pipelines."
+    stack: ["Python", "FastAPI", "PostgreSQL", "MongoDB", "Docker", "CI/CD"]
+
+  - id: "qflash"
+    company: "QFlash"
+    role:
+      pt: "Desenvolvedor Backend"
+      en: "Backend Engineer"
+    period:
+      pt: "dez/2024 – set/2025"
+      en: "Dec/2024 – Sep/2025"
+    location: "São Paulo, SP"
+    highlights:
+      pt:
+        - "Construção e manutenção de microsserviços escaláveis utilizando Python, FastAPI e MongoDB."
+        - "Sustentação da infraestrutura e aplicação das melhores práticas de engenharia de software."
+        - "Participação ativa em metodologias ágeis, code reviews e entrega contínua (CI/CD)."
+      en:
+        - "Engineered and maintained scalable microservices using Python, FastAPI, and MongoDB."
+        - "Sustained production infrastructure applying software engineering best practices."
+        - "Contributed across agile squads, code reviews, and continuous delivery (CI/CD)."
+    stack: ["Python", "FastAPI", "MongoDB", "Microservices", "CI/CD"]
+
+  - id: "epigene-lead"
+    company: "Epigene DNA Experts"
+    role:
+      pt: "Líder Técnico (Tech Lead) · anteriormente Desenvolvedor Backend"
+      en: "Tech Lead · previously Backend Engineer"
+    period:
+      pt: "set/2023 – jan/2025 (Tech Lead: mar/2024 – jan/2025, 11 meses)"
+      en: "Sep/2023 – Jan/2025 (Tech Lead: Mar/2024 – Jan/2025, 11 months)"
+    location: "São Paulo, SP"
+    highlights:
+      pt:
+        - "Liderança técnica (11 meses) no desenvolvimento e evolução de plataforma HealthTech hospedada no Google Cloud Platform (GCP)."
+        - "Construção de dashboards e pipelines para processamento de exames de DNA e sincronização de dados de wearables (Oura Ring, Apple Health)."
+        - "Implementação de funcionalidades de IA integrando LLMs (OpenAI e Gemini)."
+        - "Gerenciamento e automação de deploys em ambientes de Homologação e Produção."
+      en:
+        - "Technical leadership (11 months) driving a HealthTech platform hosted on Google Cloud Platform (GCP)."
+        - "Built pipelines and dashboards for DNA exam processing and wearable data sync (Oura Ring, Apple Health)."
+        - "Implemented AI features integrating OpenAI and Gemini LLMs."
+        - "Managed and automated deployments across staging and production environments."
+    stack: ["GCP", "Python", "OpenAI", "Gemini", "Oura Ring", "Apple Health", "Tech Leadership"]
+
+  - id: "alstra"
+    company: "Alstra Technologies"
+    role:
+      pt: "Desenvolvedor Python Jr."
+      en: "Python Developer"
+    period:
+      pt: "jul/2022 – fev/2024"
+      en: "Jul/2022 – Feb/2024"
+    location: "São Paulo, SP"
+    highlights:
+      pt:
+        - "Desenvolvimento de APIs RESTful estruturadas em Django e Django REST Framework (DRF) para plataforma de RH."
+        - "Implementação de processamento assíncrono com Celery e Redis, otimizando fluxos de sistema e notificações."
+        - "Integração de arquiteturas de gestão de documentos e assinaturas digitais via API (D4Sign)."
+      en:
+        - "Developed structured RESTful APIs in Django and Django REST Framework (DRF) for an HR platform."
+        - "Implemented async background processing with Celery and Redis for workflows and notifications."
+        - "Integrated document management and digital signature workflows via D4Sign API."
+    stack: ["Python", "Django", "DRF", "Celery", "Redis", "D4Sign API"]
+
+  - id: "brp"
+    company: "BRP Soluções"
+    role:
+      pt: "Desenvolvedor Full Stack Python"
+      en: "Full Stack Python Developer"
+    period:
+      pt: "nov/2020 – jun/2022"
+      en: "Nov/2020 – Jun/2022"
+    location: "Jundiaí, SP"
+    highlights:
+      pt:
+        - "Engenharia de software sob demanda, atuando do levantamento de requisitos ao deploy."
+        - "Construção de plataforma de e-learning (EdTech) de alta escalabilidade para milhares de usuários ativos (Grupo Primo)."
+        - "Desenvolvimento de e-commerce integrado a ERPs e criação de CRMs utilizando Python, Django e FastAPI."
+      en:
+        - "End-to-end software engineering from requirements discovery to production deployment."
+        - "Built a high-scale e-learning (EdTech) platform serving thousands of active users (Grupo Primo)."
+        - "Developed e-commerce platforms integrated with ERPs and custom CRMs using Python, Django, and FastAPI."
+    stack: ["Python", "Django", "FastAPI", "EdTech", "E-commerce", "ERP/CRM Integrations"]
+
+  - id: "insped"
+    company: "insped"
+    role:
+      pt: "RPA Developer"
+      en: "RPA Developer"
+    period:
+      pt: "fev/2022 – mai/2022"
+      en: "Feb/2022 – May/2022"
+    location: "São Paulo, SP"
+    highlights:
+      pt:
+        - "Desenvolvimento de automações de processos robóticos (RPA)."
+      en:
+        - "Built Robotic Process Automation (RPA) workflows."
+    stack: ["Python", "RPA", "Automation"]
+
+  - id: "valec"
+    company: "Valec Distribuidora De Veículos"
+    role:
+      pt: "Auxiliar de CPD (Júnior → Pleno)"
+      en: "IT Operations Assistant (Jr → Mid)"
+    period:
+      pt: "mar/2020 – set/2020"
+      en: "Mar/2020 – Sep/2020"
+    location: "Jundiaí, SP"
+    highlights:
+      pt:
+        - "Início de carreira em operação de TI e suporte a sistemas corporativos."
+      en:
+        - "Early career in IT operations and enterprise systems support."
+    stack: ["IT Operations", "Systems Support"]
+
+education:
+  - institution: "Estácio"
+    degree:
+      pt: "Curso Superior de Tecnologia (CST) em Análise e Desenvolvimento de Sistemas"
+      en: "Associate Degree (CST) in Systems Analysis and Development"
+    period: "2026 – 2029"
+  - institution: "Etec Vasco Antonio Venchiarutti"
+    degree:
+      pt: "Ensino Técnico em Tecnologia em Informática / Software"
+      en: "Technical Diploma in Informatics / Software Technology"
+    period: "2018 – 2019"
+
+certifications:
+  - "DOCKER Completo - Do Zero ao Avançado 2023"
+  - "Fundamentos de Python"
+  - "Fundamentos de Django"

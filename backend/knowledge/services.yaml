@@ -1,0 +1,101 @@
+pricing_policy:
+  never_quote_currency: true
+  guidance:
+    pt: "Nunca estime preços em R$, US$ ou horas fechadas. Classifique o porte técnico em P, M ou G e divida o escopo em Fase 1 (MVP) e Fase 2 (Evolução), convidando para alinhamento direto com o Bruno."
+    en: "Never quote monetary prices (R$, USD) or fixed hour quotes. Classify technical size as S, M, or L and split scope into Phase 1 (MVP) and Phase 2 (Evolution), inviting a direct alignment with Bruno."
+
+sizes:
+  P:
+    label_pt: "Porte P"
+    label_en: "Size S"
+    meaning_pt: "MVP enxuto de 1 fluxo principal, poucas integrações externas e validação rápida em produção."
+    meaning_en: "Lean MVP covering 1 core workflow, minimal external integrations, and fast production validation."
+  M:
+    label_pt: "Porte M"
+    label_en: "Size M"
+    meaning_pt: "Produto funcional com agente de IA + 2 a 3 integrações externas (ex.: WhatsApp, ERP/CRM), painel enxuto e observabilidade."
+    meaning_en: "Working product with AI agent + 2–3 external integrations (e.g., WhatsApp, ERP/CRM), clean dashboard, and observability."
+  G:
+    label_pt: "Porte G"
+    label_en: "Size L"
+    meaning_pt: "Plataforma multi-domínio, múltiplas fontes de dados (ex.: wearables, exames, ERPs), requisitos regulatórios/privacidade e evolução contínua."
+    meaning_en: "Multi-domain platform, multiple data sources (e.g., wearables, lab exams, ERPs), strict privacy/compliance needs, and ongoing evolution."
+
+playbooks:
+  - id: "whatsapp_ai_erp"
+    title:
+      pt: "Atendimento inteligente (WhatsApp / Web) + Integração com ERP ou CRM"
+      en: "AI Customer / Sales Assistant (WhatsApp / Web) + ERP or CRM Integration"
+    default_size: "M"
+    accessible_explanation:
+      pt: "Um assistente conversacional que entende o pedido do cliente, consulta informações reais no sistema da empresa (como estoque ou status de pedido) e passa o atendimento pronto com resumo para um humano quando necessário."
+      en: "A conversational assistant that understands customer requests, checks live company data (like order status or inventory), and hands off a structured summary to a human rep when needed."
+    recommended_stack: ["Python", "FastAPI Async", "Google ADK / Tool Calling", "Cloud Run (GCP)", "Firestore ou PostgreSQL"]
+    mvp_steps:
+      pt:
+        - "Canal principal conectado com regras claras de atendimento e limites de segurança"
+        - "1 a 2 consultas reais ao sistema interno (ex.: consulta de pedido ou catálogo)"
+        - "Transferência limpa para atendimento humano com resumo automático + logs de uso"
+      en:
+        - "Primary messaging channel with clear business guardrails"
+        - "1–2 live tool lookups into internal systems (e.g., order status or catalog)"
+        - "Clean human handoff with automatic summary + usage logs"
+    phase2_steps:
+      pt:
+        - "Follow-up automatizado e qualificação contínua de leads"
+        - "Painel de métricas de conversão, custo por conversa e auditoria"
+      en:
+        - "Automated follow-ups and continuous lead qualification"
+        - "Conversion metrics, per-conversation cost tracking, and audit dashboard"
+
+  - id: "healthtech_data_ai"
+    title:
+      pt: "Plataforma de dados e dashboards com IA (Saúde, Wearables ou Operações)"
+      en: "Data & AI Dashboard Platform (HealthTech, Wearables, or Operations)"
+    default_size: "G"
+    accessible_explanation:
+      pt: "Centralização automática de dados vindos de diferentes fontes (como exames, relógios inteligentes ou planilhas/APIs) em uma linha do tempo clara, com resumos assistidos por IA respeitando privacidade."
+      en: "Automatic aggregation of data from multiple sources (lab exams, wearables, or internal APIs) into a clear timeline, with privacy-first AI summaries."
+    recommended_stack: ["Python", "FastAPI", "GCP (Cloud Run + Cloud Run Jobs)", "PostgreSQL", "Vertex AI / Gemini"]
+    mvp_steps:
+      pt:
+        - "Conexão com 1 fonte de dados prioritária com limpeza e armazenamento seguro"
+        - "Visualização simples da evolução dos indicadores principais"
+        - "Resumo assistido por IA para apoiar revisão humana (sem diagnóstico autônomo)"
+      en:
+        - "Integration with 1 priority data source with secure normalization"
+        - "Clean timeline view of key indicators"
+        - "AI-assisted summary supporting human review (never autonomous diagnosis)"
+    phase2_steps:
+      pt:
+        - "Novos conectores de dados, alertas proativos e controle de permissões por perfil"
+        - "Relatórios exportáveis e trilhas completas de auditoria"
+      en:
+        - "Additional data connectors, proactive alerts, and role-based access control"
+        - "Exportable reports and full audit trails"
+
+  - id: "backend_api_modernization"
+    title:
+      pt: "API crítica, microsserviços ou modernização de backend legado"
+      en: "Critical API, Microservices, or Legacy Backend Modernization"
+    default_size: "M"
+    accessible_explanation:
+      pt: "Reestruturação gradual de sistemas lentos ou difíceis de manter para uma base moderna, rápida e testada, sem precisar parar a operação atual."
+      en: "Gradual modernization of slow or brittle systems into a fast, well-tested architecture without halting live operations."
+    recommended_stack: ["Python", "FastAPI Async", "Pydantic v2", "PostgreSQL / Cosmos DB / MongoDB", "Docker", "GCP / Azure"]
+    mvp_steps:
+      pt:
+        - "Mapeamento de contratos críticos e suíte de testes de caracterização"
+        - "Migração da primeira rota/domínio de maior gargalo em FastAPI assíncrono"
+        - "Observabilidade de latência e pipeline de deploy seguro (CI/CD)"
+      en:
+        - "Critical contract mapping and characterization test suite"
+        - "Migration of the highest-bottleneck domain into async FastAPI"
+        - "Latency observability and safe CI/CD deployment pipeline"
+    phase2_steps:
+      pt:
+        - "Migração incremental dos demais módulos e desativação segura do legado"
+        - "Otimização de custos de banco e escala sob demanda"
+      en:
+        - "Incremental cutover of remaining modules and safe legacy retirement"
+        - "Database cost optimization and autoscaling"
